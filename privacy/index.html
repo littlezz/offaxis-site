@@ -7,12 +7,52 @@
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 640px; margin: 0 auto; padding: 48px 24px; line-height: 1.6; color: #1a1a1a; }
     a { color: #2f6f4e; }
+    h2 { font-size: 1.15em; margin-top: 1.8em; }
+    footer { margin-top: 48px; font-size: 14px; color: #666; }
   </style>
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p>This policy is being finalized and will be published before the app is released.</p>
-  <p>For privacy questions in the meantime, email <a href="mailto:feedback@offaxisapp.com">feedback@offaxisapp.com</a>.</p>
-  <p><a href="/">Home</a></p>
+  <p>Last updated: December 23, 2026</p>
+  <p>This Privacy Policy explains how Yihui Zhu ("we", "us") handles information when you use the app and when you visit offaxisapp.com. The app is made by an individual developer, Yihui Zhu.</p>
+
+  <h2>Information stored on your device</h2>
+  <p>Conversations, long-term memory, people, About me notes, and perspective settings are stored on your device. We do not create accounts, and we do not keep a copy of your conversation history on our server. You can export or back up your data, or delete conversations, in the app. Deleting the app removes the data it stored on your device.</p>
+
+  <h2>Information we process</h2>
+  <p>When you send a message, the app sends the message and the context needed to generate a reply to our server: conversation history, long-term memory, people, About me, and perspective settings. Our server passes this information to our AI service provider to generate a reply. We use it only to provide the app's core functionality: generating replies and updating the context you choose to keep.</p>
+  <p>Our server has no database. Conversation content is not written to the server's disk. A reply is kept in memory for 15 minutes after the last frame so the app can reconnect after a dropped connection. After that, or when the server restarts, it is gone. Our server is located in the United States.</p>
+  <p>To verify your subscription, the app sends Apple's signed transaction information to our server. We use the transaction identifier as a routing key and do not create an account or keep a purchase history.</p>
+
+  <h2>AI service provider</h2>
+  <p>Requests are sent to OpenRouter, a third-party AI service, and routed only to open-weight models on zero-retention endpoints. OpenRouter receives the messages and context described above and forwards them to the model provider to generate a reply. We do not send account information, device information, or analytics data with these requests. Under this zero-retention constraint, the model provider does not keep message content and does not use it for training. OpenRouter records basic request metadata such as token counts and latency, without message content. OpenRouter and its model providers may process data in the United States and other countries where they operate.</p>
+
+  <h2>Server logs</h2>
+  <p>We keep operational logs to run the service, secure it, and investigate abuse. These logs may include request time, session and message identifiers, the subscription transaction identifier, model name, token counts, timing, HTTP status, error type, and request metadata such as your IP address. They do not include the content of your messages or replies, and they are not used for advertising, analytics, or training. Logs are kept in the server's system logs and rotated by the operating system.</p>
+
+  <h2>Other third parties</h2>
+  <p>Apple processes payments, subscriptions, and refunds; we do not receive your payment details. We use a hosting provider located in the United States to run our server. We do not use advertising or analytics SDKs, cross-app tracking, or third-party crash reporting. We do not sell your personal information or share it for cross-context behavioral advertising.</p>
+
+  <h2>Retention and your choices</h2>
+  <p>Local data remains on your device until you delete it or delete the app. Replies are removed from server memory after 15 minutes. Server logs are kept as described above. You can export your data and delete conversations in the app, and you can withdraw your permission for AI sharing in the app's settings. To make a privacy request, including access, correction, or deletion, contact us using the details below. Depending on where you live, you may have additional rights under applicable privacy law.</p>
+
+  <h2>Security</h2>
+  <p>We use HTTPS for connections to our server, do not write conversation content to the server's disk, and limit server logs as described in this policy. No method of transmission or storage is completely secure, and we cannot guarantee absolute security.</p>
+
+  <h2>Children</h2>
+  <p>The app is not directed to children, and we do not knowingly collect personal information from children.</p>
+
+  <h2>Legal and safety</h2>
+  <p>We may preserve or disclose information when required by law. OpenRouter screens all requests, including zero-retention requests, for child sexual abuse material (CSAM). Content flagged by that screening may be kept for review and reported as required by law; material that has been reported may be kept for one year.</p>
+
+  <h2>Changes</h2>
+  <p>We may update this policy. If we make material changes, we will update the date above and, where required, ask for your permission in the app. If we change the AI provider or the data we send to it, we will ask you again in the app.</p>
+
+  <h2>Contact</h2>
+  <p>Yihui Zhu — <a href="mailto:feedback@offaxisapp.com">feedback@offaxisapp.com</a></p>
+
+  <footer>
+    <p><a href="/support/">Support</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></p>
+  </footer>
 </body>
 </html>
